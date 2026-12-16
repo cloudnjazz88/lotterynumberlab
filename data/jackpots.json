@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T15:08:42.636Z",
+  "updatedAt": "2026-12-16T15:30:41.649Z",
   "games": {
     "megamillions": {
       "estimatedJackpot": {
@@ -14,7 +14,7 @@
       },
       "nextDrawing": "2026-12-19T04:00:00.000Z",
       "sourceUrl": "https://www.megamillions.com/",
-      "verifiedAt": "2026-12-16T15:08:42.636Z"
+      "verifiedAt": "2026-12-16T15:30:41.649Z"
     },
     "powerball": {
       "estimatedJackpot": {
