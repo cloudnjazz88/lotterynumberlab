@@ -1,20 +1,20 @@
 {
-  "updatedAt": "2026-12-16T05:16:45.296Z",
+  "updatedAt": "2026-12-16T14:11:02.896Z",
   "games": {
     "megamillions": {
       "estimatedJackpot": {
-        "amount": 60000000,
-        "display": "$60 Million",
+        "amount": 70000000,
+        "display": "$70 Million",
         "currency": "USD"
       },
       "cashOption": {
-        "amount": 25400000,
-        "display": "$25.4 Million",
+        "amount": 29600000,
+        "display": "$29.6 Million",
         "currency": "USD"
       },
-      "nextDrawing": "2026-12-16T04:00:00.000Z",
+      "nextDrawing": "2026-12-19T04:00:00.000Z",
       "sourceUrl": "https://www.megamillions.com/",
-      "verifiedAt": "2026-12-16T01:49:26.170Z"
+      "verifiedAt": "2026-12-16T14:11:02.896Z"
     },
     "powerball": {
       "estimatedJackpot": {
@@ -29,7 +29,7 @@
       },
       "nextDrawing": "2026-12-17T03:59:00.000Z",
       "sourceUrl": "https://www.powerball.com/",
-      "verifiedAt": "2026-12-16T05:16:45.296Z"
+      "verifiedAt": "2026-12-16T14:11:02.896Z"
     }
   }
 }
