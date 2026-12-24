@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T18:16:06.931Z",
+  "updatedAt": "2026-12-24T10:06:18.323Z",
   "games": {
     "megamillions": {
       "estimatedJackpot": {
@@ -14,22 +14,22 @@
       },
       "nextDrawing": "2026-12-26T04:00:00.000Z",
       "sourceUrl": "https://www.megamillions.com/",
-      "verifiedAt": "2026-12-23T18:16:06.931Z"
+      "verifiedAt": "2026-12-24T10:06:18.323Z"
     },
     "powerball": {
       "estimatedJackpot": {
-        "amount": 89000000,
-        "display": "$89 Million",
+        "amount": 113000000,
+        "display": "$113 Million",
         "currency": "USD"
       },
       "cashValue": {
-        "amount": 37600000,
-        "display": "$37.6 Million",
+        "amount": 47700000,
+        "display": "$47.7 Million",
         "currency": "USD"
       },
-      "nextDrawing": "2026-12-24T03:59:00.000Z",
+      "nextDrawing": "2026-12-27T03:59:00.000Z",
       "sourceUrl": "https://www.powerball.com/",
-      "verifiedAt": "2026-12-23T18:16:06.931Z"
+      "verifiedAt": "2026-12-24T10:06:18.323Z"
     }
   }
 }
