@@ -1,9 +1,0 @@
-{
-  "reason": "data-or-pages-updated",
-  "baseCommit": "f9d9c477b62cc47039be98b1be6da752e59ad6ad",
-  "targetCommit": "8e66c867dcc0c83b75ceb3ed754989cda322a1d0",
-  "snapshotId": "mm:2026-12-25|pb:2026-12-28|jp:2026-12-29T19:15:58.865Z",
-  "createdAt": "2026-12-29T19:16:04.432Z",
-  "updatedAt": "2026-12-29T19:16:04.468Z",
-  "retries": 0
-}
